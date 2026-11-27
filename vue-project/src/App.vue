@@ -1,7 +1,11 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
 </script>
 
 <template>
-  <HelloWorld />
+  <main>
+    <h1>Практичне завдання Vue</h1>
+  </main>
 </template>
+
+<style scoped>
+</style>
